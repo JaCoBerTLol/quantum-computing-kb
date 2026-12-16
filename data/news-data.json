@@ -1,8 +1,1328 @@
 {
-  "lastUpdated": "2026-12-13",
-  "lastScraped": "2026-12-13 10:38:33",
+  "lastUpdated": "2026-12-16",
+  "lastScraped": "2026-12-16 10:29:23",
   "description": "量子行业资讯 — 每3天自动更新（量子计算/通信/精密测量）",
   "items": [
+    {
+      "id": "n4a1c24",
+      "title": "Sparrow Quantum to Lead New Photonic Quantum Test Centre",
+      "summary": "Insider Brief Sparrow Quantum will lead a consortium establishing OPTIC Copenhagen, a shared centre for testing and integrating photonic quantum components. The project has a total budget of DKK 79.75 million (€10.7 million), including DKK 38.9 million (€5.2 million) from Innovation Fund Denmark. Co",
+      "date": "2026-12-16",
+      "category": "policy",
+      "source": "The Quantum Insider",
+      "url": "https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/",
+      "isKey": true
+    },
+    {
+      "id": "n177243",
+      "title": "Study: Companies Struggle to Identify Cryptographic Assets",
+      "summary": "Insider&#8217;s Brief A study of 20 security professionals and managers in eight countries found that about half lacked a clear picture of their organizations’ cryptographic assets, complicating the transition to post-quantum cryptography. Management support, regulatory requirements and third-party ",
+      "date": "2026-12-16",
+      "category": "industry",
+      "source": "The Quantum Insider",
+      "url": "https://thequantuminsider.com/2026/12/16/study-companies-struggle-to-identify-cryptographic-assets/",
+      "isKey": true
+    },
+    {
+      "id": "n09b297",
+      "title": "eleQtron establishes Scientific Advisory Board to Advance Scalable Quantum Computing",
+      "summary": "Insider Brief eleQtron has established a Scientific Advisory Board comprising three experts in quantum information science, trapped-ion computing, quantum benchmarking and error correction. The board will advise the company on scalable quantum architectures, qubit control, hardware characterisation ",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "The Quantum Insider",
+      "url": "https://thequantuminsider.com/2026/12/16/eleqtron-appoints-three-experts-scientific-advisory-board/",
+      "isKey": true
+    },
+    {
+      "id": "n963453",
+      "title": "Universal source compression tightens security for quantum key distribution",
+      "summary": "Practical quantum key distribution (QKD) protocols require a finite-size security proof, and the conventional phase error correction (PEC) approach cannot achieve the asymptotically optimal key rate. This work proposes a new PEC-type strategy, achieving an asymptotically optimal key rate through a v",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/riken-quantum-key-distribution-universal-source/",
+      "isKey": true
+    },
+    {
+      "id": "nb0d932",
+      "title": "Entangled photons could boost sensing accuracy over lossy networks",
+      "summary": "Quantum network sensing leverages multipartite entanglement, distributing correlated photons to enhance precision beyond standard limits.",
+      "date": "2026-12-16",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/keio-quantum-entangled-photons-boost-sensing/",
+      "isKey": true
+    },
+    {
+      "id": "ndcd0e2",
+      "title": "Researchers map quantum arithmetic to matrix operations",
+      "summary": "The Quantum Fourier Transform (QFT) is a fundamental building block of quantum computing, playing a key role in quantum arithmetic and several relevant quantum algorithms. This work presents a comprehensive study of the QFT and its inverse counterpart (IQFT) from analytical, graphical, circuit-based",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/miguel-hernandez-quantum-arithmetic-map-matrix/",
+      "isKey": true
+    },
+    {
+      "id": "n2b5fc4",
+      "title": "Quantum scrambling tests may be within reach of existing computers",
+      "summary": "Quantum computers have seemingly performed calculations impossible for even the most powerful supercomputers, until now. A new simulation technique accurately reproduces recent “quantum scrambling” experiments involving up to 65 qubits, matching the scale of devices from Google, IBM/Algorithmiq and ",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-scrambling-simulation-reduced-quantum-register-method/",
+      "isKey": true
+    },
+    {
+      "id": "na95403",
+      "title": "Antimony implants could enable more complex qubits in silicon chips",
+      "summary": "Antimony atoms have been successfully implanted into silicon just 2. 3nm apart, an unprecedented proximity enabling shared electron interactions needed for geometrically controlled qubit gates. Previous methods using single ions achieved separations of around 6. The work comes from researchers at UN",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/antimony-implants-enable-complex-silicon-qubits/",
+      "isKey": true
+    },
+    {
+      "id": "nc34b5a",
+      "title": "Ion qubits show >96% erasure fraction with a bias of 1000",
+      "summary": "Errors in a logical qubit have now been shaped to favour specific corrections, exceeding 96% erasure alongside a 1000:1 bias towards errors originating from the lower qubit state, while almost entirely eliminating leakage or bit flips. This unusual combination simplifies identifying and fixing fault",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/ion-qubits-high-dimensional-error-correction-bias/",
+      "isKey": true
+    },
+    {
+      "id": "nb9052e",
+      "title": "Quantum noise models could generalise across devices using syndrome data",
+      "summary": "Can error correction data reveal more about a quantum computer’s flaws than just individual circuit failures? A new approach reduces discrepancies between predicted and observed behaviours, measured as a z-score improvement of up to ten times across diverse qubit technologies, while also predicting ",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-noise-models-syndrome-data-generalisation/",
+      "isKey": true
+    },
+    {
+      "id": "n4d6618",
+      "title": "Entanglement distillation could cut qubit pairs needed to reach 0.95 fidelity",
+      "summary": "Entangled pairs now require fewer resources to achieve high-fidelity links than previously possible, a new distillation method reaches 95% fidelity using just 26,400 initial qubit pairings. This contrasts with over 320,770 required by established protocols under similar conditions involving coherent",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/entanglement-distillation-achieving-high-fidelity-qubit-pairs/",
+      "isKey": true
+    },
+    {
+      "id": "n91ef6e",
+      "title": "Quantum images bypass heat noise for clearer pictures",
+      "summary": "Conventional infrared cameras falter when faced with intensely hot scenes, quickly overwhelmed by their own thermal emissions. Quantum imaging with undetected photons (QIUP) circumvents this limitation, successfully reconstructing images of thermally emitting objects, including a candle’s flame, wit",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-imaging-bypasses-thermal-noise-for-clarity/",
+      "isKey": true
+    },
+    {
+      "id": "n83038f",
+      "title": "Quinone simulations could cut quantum circuit errors below 0.50meV with two layers",
+      "summary": "Reduction-energy root-mean-square errors of just 1. 29 to 13. 88 meV now match those achieved with twice the computational layers, a result previously requiring errors up to ~600 meV larger at ten active orbitals. The work comes from researchers at Fudan University, Zhengzhou University and Benha Un",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quinone-simulations-reducing-circuit-errors-below-05mev/",
+      "isKey": true
+    },
+    {
+      "id": "n8366d8",
+      "title": "Photon pairs demonstrate 28 ebit entanglement using novel spectroscopy method",
+      "summary": "Can entangled photons truly hold enough information for a fully connected quantum network? Measurements now confirm they can, achieving a certified Schmidt rank exceeding 327 million, far beyond previous demonstrations limited to around one thousand. This breakthrough also delivers direct certificat",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/photon-pairs-demonstrate-high-degree-entanglement-spectroscopy/",
+      "isKey": true
+    },
+    {
+      "id": "n36f8c0",
+      "title": "Quantum forecasting could extend simulator runs past current limits",
+      "summary": "Forecasting future behaviour in complex quantum systems now reaches further than previously possible, data gleaned from just half a simulated time window can predict dynamics over extended timescales. An 85-qubit simulator’s initial data is cleverly combined with classical computation to overcome no",
+      "date": "2026-12-16",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-simulators-extending-simulation-runtimes-limits/",
+      "isKey": true
+    },
+    {
+      "id": "nfaec6c",
+      "title": "Qubit routing fixes swap layer counts; may cut circuit depth by 48%",
+      "summary": "A constraint programming approach now outperforms established methods by delivering qubit routes 48% shallower than those found using the widely adopted SABRE heuristic. This improvement stems from correcting an error in previous exact routing techniques which miscalculated swap layer complexity, a ",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/qubit-routing-constraint-programming-circuit-depth-reduction/",
+      "isKey": true
+    },
+    {
+      "id": "n659f22",
+      "title": "Sun Yat-Sen University models quantum band mixing in Fermi gas",
+      "summary": "Coherent multiband dynamics of an ultracold Fermi gas in a one-dimensional optical lattice AUTHORS AND AFFILIATIONS: Haoyi Zhang Affiliation: School of Physics and Astronomy, Sun Yat-Sen University, Zhuhai 519082, China Hang Yu Affiliation: School of Physics and Astronomy, Sun Yat-Sen University, Zh",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/sun-yat-sen-university-quantum-fermi/",
+      "isKey": true
+    },
+    {
+      "id": "ndff698",
+      "title": "Private quantum sensing errors linked to eavesdropper’s information",
+      "summary": "Efforts towards understanding private network quantum sensing are hindered by a lack of a shared conceptual framework between quantum metrology and quantum communications. The exponential of the difference of the information held by an eavesdropper and that of the legitimate users bounds the ratio b",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/universita-degli-private-quantum-sensing-errors/",
+      "isKey": true
+    },
+    {
+      "id": "na31aef",
+      "title": "A new cavity design steers qubits with sub-picosecond Raman pulses",
+      "summary": "Plasmonic nanocavities enable room-temperature qubit control using far-detuned Raman control, bypassing sub-picosecond phonon dephasing.",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/central-south-sub-picosecond-raman-pulses/",
+      "isKey": true
+    },
+    {
+      "id": "n81d8ab",
+      "title": "Quantum switch puts qubit interactions in indefinite causal order",
+      "summary": "Indefinite causal order allows coherent control of the order of quantum operations, and a quantum-switch protocol uses spectral selection to place the interactions of a stationary target qubit with two independent bosonic modes in indefinite causal order. The control-dependent shift of the target fr",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/politecnica-metropolitana-causal-order-quantum-switch/",
+      "isKey": true
+    },
+    {
+      "id": "ne16f43",
+      "title": "Transmon qubit reveals coupling to three photon modes at once",
+      "summary": "A new measurement protocol characterizes light-matter interactions, showing a transmon qubit’s coupling to three photon modes simultaneously.",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/umd-transmon-qubit-coupling-three-photon/",
+      "isKey": true
+    },
+    {
+      "id": "n57d934",
+      "title": "Sparrow Quantum to lead €10.7mn Danish photonics test centre",
+      "summary": "Sparrow Quantum will lead a consortium to establish OPTIC Copenhagen, the Open Photonic Quantum Test and Integration Centre. The DKK 79.75 million (€10.7 million) project, including DKK 38.9 million (€5.2 million) from Innovation Fund Denmark, will provide shared facilities to test photonic quantum ",
+      "date": "2026-12-16",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/optic-sparrow-quantum-lead-10-7mn-danish/",
+      "isKey": true
+    },
+    {
+      "id": "ne59e0d",
+      "title": "Atom Computing Opens Toronto Office for Photonics Research",
+      "summary": "Insider Brief Atom Computing will open a new office in Toronto, Canada, focused on developing photonics and optical technologies for its neutral-atom quantum computers. The new team will work on optical systems designed to support precise qubit control, hardware reliability and the development of ut",
+      "date": "2026-12-15",
+      "category": "industry",
+      "source": "The Quantum Insider",
+      "url": "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research/",
+      "isKey": true
+    },
+    {
+      "id": "nc99d0a",
+      "title": "Zapata Quantum Launches Q-Day Clock for Encryption Risk Planning",
+      "summary": "Insider Brief Zapata Quantum has launched the Q-Day Clock, a tool that estimates when quantum computers could become capable of breaking current cryptographic standards. Built on the company&#8217;s Quantum Pilot platform, the tool updates quantum resource estimates and timelines using advances in a",
+      "date": "2026-12-15",
+      "category": "policy",
+      "source": "The Quantum Insider",
+      "url": "https://thequantuminsider.com/2026/12/15/zapata-quantum-tool-quantum-threat-timelines/",
+      "isKey": true
+    },
+    {
+      "id": "n2f525c",
+      "title": "RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds",
+      "summary": "Insider Brief RedStone and Securitize announced what they describe as the first delivery of oracle data secured by post-quantum digital signatures on the Ethereum testnet. The new data feeds use ML-DSA, a NIST-standardized quantum-resistant signature algorithm, to authenticate net asset valuations f",
+      "date": "2026-12-15",
+      "category": "policy",
+      "source": "The Quantum Insider",
+      "url": "https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/",
+      "isKey": true
+    },
+    {
+      "id": "n44ca50",
+      "title": "Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum to Scale U.S. Quantum Photonics Manufacturing",
+      "summary": "San Diego-based Monarch Quantum has secured a $40 million convertible note investment from Quantinuum to expand its U.S. quantum photonics manufacturing capabilities. The funding brings Monarch's total financing to $95 million and deepens their partnership to supply laser and integrated photonics su",
+      "date": "2026-12-15",
+      "category": "industry",
+      "source": "Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/monarch-quantum-secures-40-million-convertible-note-investment-from-quantinuum-to-scale-u-s-quantum-photonics-manufacturing/",
+      "isKey": true
+    },
+    {
+      "id": "nc88ad0",
+      "title": "Telia Finland, Nokia, and QMill Demonstrate Hybrid Quantum-Powered IPsec Encryption on Commercial 5G Base Station",
+      "summary": "Telia Finland, Nokia, and QMill demonstrated a hybrid quantum-powered IPsec encryption PoC on a commercial 5G base station using NIST-standardized ML-KEM paired with QMill's cloud-orchestrated quantum primitives. The architecture successfully secured 5G backhaul traffic over standard telecom hardwar",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station/",
+      "isKey": true
+    },
+    {
+      "id": "n190b3a",
+      "title": "QMill Establishes UK Subsidiary and Joins IQM-Led FabriQ Consortium to Build 150-Qubit ProQure Testbed",
+      "summary": "Finnish quantum software developer QMill has established a UK subsidiary and joined the IQM-led FabriQ consortium for the UK's ProQure program. QMill will help develop a programmable 150-qubit superconducting quantum computing testbed hosted at EPCC. Within the consortium, the company focuses on qua",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/qmill-establishes-uk-subsidiary-and-joins-iqm-led-fabriq-consortium-to-build-150-qubit-proqure-testbed/",
+      "isKey": true
+    },
+    {
+      "id": "n964b63",
+      "title": "NVision Deploys POLARIS Quantum-Enhanced MRI System in Australia and Launches Preclinical Seed Grant Program",
+      "summary": "NVision Quantum Technologies installed its first Australian POLARIS quantum-enhanced MRI system at the University of Sydney to provide national researchers with advanced hyperpolarization hardware. Alongside this deployment, the company launched a Seed Grant Program to support preclinical metabolic ",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/nvision-deploys-polaris-quantum-enhanced-mri-system-in-australia-and-launches-preclinical-seed-grant-program/",
+      "isKey": true
+    },
+    {
+      "id": "nbb0b91",
+      "title": "Ulm University Quantum Physicists and NVision Co-Founders Fedor Jelezko and Martin Plenio Awarded €2.5 Million ($2.7 Million USD) 2027 Leibniz Prize",
+      "summary": "Ulm University professors and NVision co-founders Fedor Jelezko and Martin Plenio have been awarded Germany’s €2.5 million 2027 Leibniz Prize. The DFG recognized their pioneering 15-year collaboration in quantum optics and spin physics, particularly for advancing biomedical imaging and quantum techn",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/ulm-university-quantum-physicists-and-nvision-co-founders-fedor-jelezko-and-martin-plenio-awarded-e2-5-million-2-7-million-usd-2027-leibniz-prize/",
+      "isKey": true
+    },
+    {
+      "id": "nbe21d8",
+      "title": "NVision Quantum Technologies Demonstrates Room-Temperature Optical Spin Readout of Individual Designed Molecules",
+      "summary": "NVision Quantum Technologies, in partnership with Ulm University, has demonstrated room-temperature optically detected magnetic resonance and coherent spin control on individual custom-engineered organic molecules (BTC-Cz2). This breakthrough establishes molecular quantum sensing as a commercial ver",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/nvision-quantum-technologies-demonstrates-room-temperature-optical-spin-readout-of-individual-designed-molecules/",
+      "isKey": true
+    },
+    {
+      "id": "n9458f9",
+      "title": "Quantum Art Unveils Clifford Compiler Compressing Arbitrary Operations to Four or Fewer Multiqubit Gates",
+      "summary": "Quantum Art has announced a new compiler for its trapped-ion quantum architecture that compresses arbitrary Clifford operations into four or fewer native multiqubit gates without using ancilla qubits. This innovation significantly reduces circuit depth and error rates for fault-tolerant workloads li",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/quantum-art-unveils-clifford-compiler-compressing-arbitrary-operations-to-four-or-fewer-multiqubit-gates/",
+      "isKey": true
+    },
+    {
+      "id": "nac06b1",
+      "title": "QuamCore Raises $34 Million Series A-1 to Accelerate 128-Qubit Cryogenic Processor Roadmap to 2027",
+      "summary": "Superconducting quantum hardware developer QuamCore has raised $34 million in a Series A-1 funding round, bringing its total capital to $69 million. Led by Aleph, the funding will accelerate the company's roadmap to deploy a 128-qubit cryogenic processor by the end of 2027. The post QuamCore Raises ",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/quamcore-raises-34-million-series-a-1-to-accelerate-128-qubit-cryogenic-processor-roadmap-to-2027/",
+      "isKey": true
+    },
+    {
+      "id": "n006813",
+      "title": "C12 Secures France 2030 Innov’up Grant for Automated Cryogenic Chip Screening and Advances Open HPC Integration with MQSC",
+      "summary": "Paris-based C12 has won an Innov’up grant under France 2030 to automate and scale cryogenic screening for its carbon-nanotube spin qubits. Additionally, the company partnered with Germany's MQSC to integrate its quantum control stack with European HPC centers using the open QDMI standard. This colla",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/c12-secures-france-2030-innovup-grant-for-automated-cryogenic-chip-screening-and-advances-open-hpc-integration-with-mqsc/",
+      "isKey": true
+    },
+    {
+      "id": "nb57db6",
+      "title": "C12 Reports Three Carbon Nanotube Spin-Qubit Milestones and Exits France’s PROQCIMA Program",
+      "summary": "Paris-based quantum hardware developer C12 announced three major milestones for its carbon nanotube spin-qubit architecture, achieving low charge noise, high charge qubit coherence, and multi-device resonator coupling. Simultaneously, the company decided to continue its hardware development outside ",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Computing Report",
+      "url": "https://quantumcomputingreport.com/c12-reports-three-carbon-nanotube-spin-qubit-milestones-and-exits-frances-proqcima-program/",
+      "isKey": true
+    },
+    {
+      "id": "n6091fd",
+      "title": "VQE and QAOA are on thin ice.",
+      "summary": "The Quantum Dragon has never liked dead-end algorithms like the Variational Quantum Eigensolver (VQE) and the Quantum Approximate Optimization Algorithm (QAOA). They’re meant for the Noisy Intermediate-Scale Quantum (NISQ) era, and he’s a Fault-Tolerant Quantum Computing (FTQC) kind of dragon. So...",
+      "date": "2026-12-15",
+      "category": "industry",
+      "source": "Inside Quantum Technology",
+      "url": "https://www.insidequantumtechnology.com/news-archive/vqe-and-qaoa-are-on-thin-ice/",
+      "isKey": true
+    },
+    {
+      "id": "n7d05d2",
+      "title": "Congruity360 launches qSIGHT to map network crypto for quantum threats",
+      "summary": "Congruity360 announced the general availability of qSIGHT, a CSPM solution that identifies cryptographic dependencies and plans the transition to post-quantum cryptography. qSIGHT generates a CycloneDX Cryptographic Bill of Materials (CBOM) showing where, what, and how cryptography is used, and expo",
+      "date": "2026-12-15",
+      "category": "industry",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/congruity360-qsight-map-network-crypto-quantum/",
+      "isKey": true
+    },
+    {
+      "id": "n1131a0",
+      "title": "Silicon Quantum Computing and Maybell Quantum partner to expand cooling capacity",
+      "summary": "Silicon Quantum Computing (SQC) and Maybell Quantum announced a multi-year partnership to deploy Maybell’s ColdCloud cryogenic cooling platform at SQC’s Sydney facility in 2027. SQC will use Maybell’s scalable cooling architecture to expand cooling capacity, aligning with its atomic-precision QPU de",
+      "date": "2026-12-15",
+      "category": "industry",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/sqc-silicon-quantum-computing-maybell-cooling/",
+      "isKey": true
+    },
+    {
+      "id": "nd33712",
+      "title": "Aviatrix 10.2 protects connections with hybrid post-quantum encryption",
+      "summary": "Aviatrix announced Cloud Native Security Fabric 10.2, which protects traffic within clouds, between clouds, and out to the edge with hybrid post-quantum key exchange (ML-KEM-1024) on by default, available Dec. 22. Aviatrix encryption already protects 400 Gbps of production traffic, including for a F",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/post-quantum-encryption-aviatrix-10-2-connections/",
+      "isKey": true
+    },
+    {
+      "id": "nc60195",
+      "title": "Machine checks reveal limits of topological qubit protection",
+      "summary": "Machine-checkable proofs allow artificial intelligence to test every step it proposes, a capability lacking in physics because physical claims must agree with reality. However, machine-checkable bounds can be proved within the mathematics of theoretical physics, and here, researchers evaluate these ",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/physics-astronomy-topological-qubit-protection-machine/",
+      "isKey": true
+    },
+    {
+      "id": "n2d854d",
+      "title": "Zapata Quantum launches clock to track quantum threat to encryption",
+      "summary": "Zapata Quantum has released a Q-Day Clock, providing estimates of timeframes for quantum threats to encryption, as recent discoveries and progress in quantum computing have increased urgency for a transition to post-quantum cryptography. The Q-Day Clock currently estimates July 1, 2030 as the planni",
+      "date": "2026-12-15",
+      "category": "industry",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/zapata-quantum-clock-track-threat-encryption/",
+      "isKey": true
+    },
+    {
+      "id": "n2034a2",
+      "title": "Optimized qubit assignment improves quantum network reach",
+      "summary": "Flexible qubit allocation of graph states, like cluster states, enhances quantum network reach, reducing hop distance by up to 20%.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/naples-federico-qubit-assignment-improves-optimized/",
+      "isKey": true
+    },
+    {
+      "id": "n26a384",
+      "title": "What Is the Quantum Internet? A Plain-English Guide to QKD, Entanglement and the QIA",
+      "summary": "A beginner’s guide to the quantum internet, covering QKD, entanglement, quantum repeaters and the Quantum Internet Alliance building Europe’s prototype.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-internet-explained/",
+      "isKey": true
+    },
+    {
+      "id": "n7cba3c",
+      "title": "Paul Allen’s Moonshot Playbook Is What Quantum Computing May Need Next",
+      "summary": "Paul Allen never funded quantum computing, but his factory-style, open and failure-tolerant way of paying for deep science points to what quantum hardware needs next.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/paul-allen-quantum-computing/",
+      "isKey": true
+    },
+    {
+      "id": "n031299",
+      "title": "SLAC’s X-rays reveal hidden defects that limit qubit lifetimes",
+      "summary": "SLAC’s X-ray technique investigates disordered aluminum oxide, revealing defects within qubits that limit coherence time.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/hidden-defects-slac-x-rays-qubit/",
+      "isKey": true
+    },
+    {
+      "id": "na729af",
+      "title": "Riemann Computing launches Bitcoin Efficient, a post-quantum hard fork",
+      "summary": "Andrew Magdy Kamal and Riemann Computing Inc. launched Bitcoin Efficient (BTCE) on December 8, 2026, a Bitcoin hard fork from block 979,220 that replaces hashcash-only mining with “Proof of Computation.” The project, with a 21 billion BTCE supply cap, also adds a post-quantum address type and keeps ",
+      "date": "2026-12-15",
+      "category": "industry",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/riemann-computing-bitcoin-efficient-post-hard/",
+      "isKey": true
+    },
+    {
+      "id": "n1a541f",
+      "title": "Atoms tunnel through holographic Y-junctions, aiding quantum circuit design",
+      "summary": "Ultracold atoms exhibit tunneling properties within holographic Y-junctions, key for building quantum circuits.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/st-andrews-atoms-tunnel-holographic-y/",
+      "isKey": true
+    },
+    {
+      "id": "n043afb",
+      "title": "Dell PowerStoreOS 5.1 ships with post-quantum protection",
+      "summary": "Dell PowerStoreOS 5.1 now offers data security against future quantum computing threats, using key exchange for Fibre Channel.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/post-quantum-protection-dell-powerstoreos-5-1/",
+      "isKey": true
+    },
+    {
+      "id": "nb06d0e",
+      "title": "University of Illinois tool gauges your network’s quantum-safe encryption levels",
+      "summary": "U. Illinois researchers developed PQSee, a tool to measure adoption of post-quantum cryptography and assess your network’s current security against emerging threats from agentic AI and quantum computers, following the NSA’s December 2 guidance.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/ncsa-quantum-safe-encryption-levels-university/",
+      "isKey": true
+    },
+    {
+      "id": "n46807f",
+      "title": "A working blockchain prototype tested post-quantum signature schemes",
+      "summary": "A blockchain prototype tested migration from CRYSTALS-Dilithium2 to ML-DSA-44, revealing impacts beyond the signature layer, and a verification defect accepting all 20,000 mismatched identities.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/nist-post-quantum-signature-schemes-working/",
+      "isKey": true
+    },
+    {
+      "id": "na1e97f",
+      "title": "Sealsq embeds quantum crypto in AI agents for secure transactions",
+      "summary": "SEALSQ Corp is securing the future of AI agents with hardware-embedded post-quantum cryptography, creating a unified trust layer for billions of autonomous transactions.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/sealsq-embeds-quantum-crypto-agents-transactions/",
+      "isKey": true
+    },
+    {
+      "id": "n6340f6",
+      "title": "IBM builds managed workflows for quantum-classical applications",
+      "summary": "Managed workflows help orchestrate quantum processors, GPUs, storage, and compute resources at scale, as quantum computers tackle increasingly relevant scientific and industrial problems. These workflows allow researchers to package, deploy, and run quantum-classical applications across cloud-based ",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-classical-applications-ibm-managed-workflows/",
+      "isKey": true
+    },
+    {
+      "id": "ne93e7f",
+      "title": "FinHarbor adopts NSA’s post-quantum cryptography for core platform",
+      "summary": "FinHarbor has implemented post-quantum cryptography in its FINHARBOR CORE platform, drawing on the US National Security Agency’s Commercial National Security Algorithm Suite 2.0 (CNSA 2.0). The implementation uses ML-KEM-1024 for key establishment and ML-DSA-87 for digital signatures, alongside AES-",
+      "date": "2026-12-15",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/post-quantum-cryptography-finharbor-adopts-core/",
+      "isKey": true
+    },
+    {
+      "id": "n1c3efe",
+      "title": "Entanglement of formation stays stable over distance, study finds",
+      "summary": "Quantum entanglement, a fundamental resource for technologies including quantum communication, is generated through spontaneous parametric down-conversion (SPDC) producing photon pairs with strong correlations in multiple degrees of freedom. The study demonstrates retrieval of quantum correlation in",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/indian-technology-entanglement-formation-stays-stable/",
+      "isKey": true
+    },
+    {
+      "id": "n30e4a8",
+      "title": "RedStone and Securitize launch post-quantum feeds for fund values",
+      "summary": "RedStone &#038; Securitize are delivering the first onchain net asset values, secured with ML-DSA—a signature scheme resisting quantum-computer attacks.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/post-quantum-feeds-redstone-securitize-fund/",
+      "isKey": true
+    },
+    {
+      "id": "na86ff4",
+      "title": "New chip design executes controlled-Z gates on overlapping qubit pairs",
+      "summary": "Simultaneous controlled-Z (CZ) gates on two qubit pairs sharing a common fluxonium qubit were experimentally demonstrated in a fluxonium-transmon-fluxonium (FTF) architecture. The gates were driven by independently calibrated microwave pulses, reaching XEB fidelity of 99.07(6)% at the 80 ns pulse du",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/fluxonium-qubit-pairs-chip-design-executes/",
+      "isKey": true
+    },
+    {
+      "id": "n0ae338",
+      "title": "Microsoft backs New Mexico’s quantum build with open agentic stack",
+      "summary": "Microsoft partners with New Mexico to build a quantum ecosystem, leveraging its agentic approach and foundational software for a 50+ logical-qubit system.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/microsoft-quantum-agentic-stack-backs-mexico/",
+      "isKey": true
+    },
+    {
+      "id": "nf2aa80",
+      "title": "Quantinuum invests $40mn in Monarch Quantum for photonics scale-up",
+      "summary": "Quantinuum announces a strategic $40 million investment in Monarch Quantum, a developer and manufacturer of advanced photonics technologies. The investment, formalized through a secured convertible promissory note with a $20 million additional option, is intended to strengthen the US supply chain fo",
+      "date": "2026-12-15",
+      "category": "industry",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantinuum-invests-40mn-monarch-quantum-photonics/",
+      "isKey": true
+    },
+    {
+      "id": "n7c5690",
+      "title": "Photonic qubits could tolerate up to 18.2db noise with this new scheme",
+      "summary": "A single defect-based logic gate demands roughly 3200 physical qubits to maintain error rates below 10⁻⁶, a previously unquantified constraint on scaling photonic computers. New work establishes an approximate 18. 2 dB threshold for acceptable noise levels within each optical component during comput",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/photonic-qubits-fault-tolerance-cluster-state-scheme/",
+      "isKey": true
+    },
+    {
+      "id": "nba0409",
+      "title": "QMill expands to the UK, joins quantum computing testbed project",
+      "summary": "QMill expands to the UK and joins the FabriQ consortium, supported through the UK Government’s ProQure program. QMill will contribute applications in quantum-safe cryptography and industrial optimization to the consortium building a 150-qubit superconducting quantum computing testbed.",
+      "date": "2026-12-15",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-computing-testbed-qmill-joins/",
+      "isKey": true
+    },
+    {
+      "id": "nb71fa4",
+      "title": "Aspen Institute maps plans for a quantum cryptography emergency",
+      "summary": "Aspen Digital, a program of the Aspen Institute, released a first-of-its-kind bundle of resources and migration plans on December 14th, 2026, to aid in the transition to post-quantum cryptography (PQC) and protect sensitive data. These seven detailed resources include managed, accelerated, and emerg",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-cryptography-emergency-aspen-institute-plans/",
+      "isKey": true
+    },
+    {
+      "id": "nb59a18",
+      "title": "QuamCore targets one million qubits by 2030 with new funding",
+      "summary": "QuamCore raised 34m and is advancing its goal of operating a 128-qubit quantum computer by three years, with a plan to reach one million qubits by 2030. The company has developed a technology enabling a million qubits to fit within a single cryogenic refrigerator, reducing costs and complexity.",
+      "date": "2026-12-15",
+      "category": "industry",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quamcore-targets-one-million-qubits/",
+      "isKey": true
+    },
+    {
+      "id": "n10b456",
+      "title": "Quantum entanglement may face limits from gravity at around 10 billion scales",
+      "summary": "A processor scaling to solve real-world problems might first encounter the pull of gravity, disrupting entanglement before achieving fault tolerance. Calculations suggest even an RSA-2048-scale superconducting computer faces this “gravitational ceiling”, with estimates showing gravitational influenc",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-entanglement-gravity-limits-at-large-scales/",
+      "isKey": true
+    },
+    {
+      "id": "nff2eb0",
+      "title": "Tsinghua University team shows faster quantum error correction may be possible",
+      "summary": "Error rates in logical qubits have now dropped below provable thresholds even when every operation within a circuit experiences arbitrary noise. Unlike previous analyses relying on simplified assumptions about errors, these findings establish fault tolerance under fully general “circuit-level” condi",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-error-correction-single-shot-speedup/",
+      "isKey": true
+    },
+    {
+      "id": "n4a428e",
+      "title": "Quantum magnetic cube motion read by electron spins in diamond",
+      "summary": "Coupling mechanical oscillators to quantum spins, such as nitrogen-vacancy (NV) centers in diamond, provides a promising route toward spin-based sensing and control. Researchers demonstrated spin-based readout of the mechanical motion of a levitated 250~μm ferromagnetic cube confined in a magnetic P",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/leiden-university-quantum-magnetic-cube-motion/",
+      "isKey": true
+    },
+    {
+      "id": "n21d255",
+      "title": "Ion diffusion simulation uses up to 32 grid points, aided by five qubits",
+      "summary": "Previously, models of alkaline electrolyzer membranes lacked both three-layer geometry and accounted for how hydroxide ion diffusivity changes alongside water concentration. Now, a hybrid quantum-classical approach successfully simulates charge diffusion through such complex membranes, using between",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/qubit-aided-ion-diffusion-simulation-membrane-exchange/",
+      "isKey": true
+    },
+    {
+      "id": "nfa7b91",
+      "title": "Quantum simulation tracks string breaking using 61, 73% fewer gates",
+      "summary": "Native CZ gate counts, a major hurdle to scaling up complex quantum simulations, have fallen by as much as 73% thanks to a new approach to modelling string breaking in gauge theory. By tracking real-time dynamics between static charges using IBM’s superconducting processors, this work demonstrates s",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-simulation-string-breaking-gate-reduction-dynamics/",
+      "isKey": true
+    },
+    {
+      "id": "n87ba7d",
+      "title": "Qudits reduce Shor’s algorithm control register size",
+      "summary": "Shor’s algorithm factors an integer by finding the period of a modular function, and its qubit implementation requires a control register large enough to resolve the phases that encode this period. This work investigates whether higher-dimensional quantum systems (qudits) can reduce the size of the ",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/optical-quantum-control-register-qudits-reduce/",
+      "isKey": true
+    },
+    {
+      "id": "n1c4d8e",
+      "title": "Arclight Quantum’s Rust framework may accelerate quantum machine learning by 51.89x",
+      "summary": "Across demanding ten-qubit Quantum Neural Network benchmarks, a new framework accelerated training by as much as 51. 89 times compared to existing tools. ArcQML, built in Rust, achieves this leap while slashing peak memory usage to approximately 1/90th of its competitors during Variational Quantum E",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/arcqml-rust-framework-for-quantum-machine-learning/",
+      "isKey": true
+    },
+    {
+      "id": "n86c231",
+      "title": "Jhargram Raj College Team finds entanglement network needing just one qubit",
+      "summary": "Partial Entanglement Swapping Network Establishing multi-party quantum entanglement typically demands more than two bits of classical communication, until now. A new protocol generates certifiable connections between three distinct observers using just one classical bit and two partially entangled p",
+      "date": "2026-12-15",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/entanglement-swapping-network-single-qubit-implementation/",
+      "isKey": true
+    },
+    {
+      "id": "n95a64f",
+      "title": "Three-qubit states need more resources than once thought",
+      "summary": "New research demonstrates that generating all possible entanglement within three-qubit systems requires more resources than previously believed, proving any set of M resources can create at most M distinct configurations.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/tongji-university-three-qubit-states-need/",
+      "isKey": true
+    },
+    {
+      "id": "ncfe604",
+      "title": "Quantum diamond sensors map 50Hz fields in lab transformer",
+      "summary": "NV centers in diamond, a type of quantum sensing, mapped 50Hz magnetic fields around a lab transformer, measuring values up to tens of millitesla.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-diamond-sensors-map-50hz-transformer/",
+      "isKey": true
+    },
+    {
+      "id": "n1eb6d7",
+      "title": "Data security firm PKWARE says crypto agility is key to seamless quantum readiness",
+      "summary": "PKWARE offers a path to protect sensitive data with post-quantum algorithms, automating policy from endpoint to mainframe.",
+      "date": "2026-12-15",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-readiness-data-security-firm-pkware/",
+      "isKey": true
+    },
+    {
+      "id": "na82a2d",
+      "title": "Atom Computing scales quantum computers with Toronto photonics team",
+      "summary": "Atom Computing announced it will open a new office in Toronto, Ontario, expanding its international research and development footprint. The site will focus on advancing core technologies in photonics and optics, accelerating the development of utility-scale quantum computers, as the company continue",
+      "date": "2026-12-15",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/atom-computing-scales-quantum-computers-toronto/",
+      "isKey": true
+    },
+    {
+      "id": "nd14df4",
+      "title": "New code boosts post-quantum Module Isogeny Key Exchange key exchange on x86 chips",
+      "summary": "Module Isogeny Key Exchange (MIKE) is an emerging post-quantum non-interactive key exchange proposal, and AVX-512 has accelerated related cryptographic software on x86 by exploiting parallelism in multiprecision arithmetic. To exploit this parallelism in MIKE, the authors present AVXMIKE, a low-late",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/amd-key-exchange-code-boosts-post/",
+      "isKey": true
+    },
+    {
+      "id": "n4708ee",
+      "title": "Aviatrix embeds post-quantum encryption in cloud connections, on by default",
+      "summary": "Aviatrix 10.2 embeds hybrid key exchange utilizing standards from NIST, protecting cloud connections with future-proof cryptography, on by default.",
+      "date": "2026-12-15",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/post-quantum-encryption-aviatrix-embeds-connections/",
+      "isKey": true
+    },
+    {
+      "id": "n6c324a",
+      "title": "Interference engineering could boost quantum engine power and efficiency",
+      "summary": "Dehua Liu, Haohan Li, Biao Xiong, and Chuanjia Shan found that evolution–pause synthesis (EPS) suppresses nonadiabatic transitions through destructive interference without auxiliary control fields, achieving higher output power than conventional and counterdiabatic driving protocols. An interacting ",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/hubei-normal-interference-engineering-boost-quantum/",
+      "isKey": true
+    },
+    {
+      "id": "nd42e1c",
+      "title": "Quantum channel construction relies on 150-dimensional space",
+      "summary": "An explicit quantum channel on five qubits was constructed, demonstrating that entangling the inputs increases the rate of classical communication. The construction uses a 25-dimensional code in a 150-dimensional space and relies on improved one-copy and two-copy estimates.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/taiwan-quantum-channel-construction-relies-150/",
+      "isKey": true
+    },
+    {
+      "id": "n609b90",
+      "title": "Researchers built logical qubits using a ‘bicycle’ error code",
+      "summary": "Researchers built logical qubits using a bivariate bicycle code, achieving low-overhead quantum operations.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/hefei-bicycle-error-code-logical-qubits/",
+      "isKey": true
+    },
+    {
+      "id": "nc07728",
+      "title": "NVision reads molecular electron spin",
+      "summary": "NVision detected the electron spin of a single, custom organic molecule at room temperature, advancing quantum sensing technology.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/molecular-electron-spin-nvision-reads/",
+      "isKey": true
+    },
+    {
+      "id": "n8bf774",
+      "title": "Terrestream adds quantum-resistant encryption to home air monitors",
+      "summary": "Terrestream’s free update adds post-quantum encryption to its indoor air quality monitors, shielding data from future decryption by quantum computers.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-resistant-encryption-terrestream-adds-monitors/",
+      "isKey": true
+    },
+    {
+      "id": "n95d386",
+      "title": "Splendor Labs launches post-quantum authentication for banks and users",
+      "summary": "Splendor Labs SA unveiled the public demonstration of Splendor Quantum Authenticator (SQA), extending its security ecosystem to retail and institutional users worldwide. The announcement represents an expansion of Splendor Labs' mission toward protecting digital identities, financial transactions an",
+      "date": "2026-12-15",
+      "category": "industry",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/splendor-labs-post-quantum-authentication-users/",
+      "isKey": true
+    },
+    {
+      "id": "n02db77",
+      "title": "Microsoft to provide quantum software for New Mexico labs",
+      "summary": "Microsoft Quantum is collaborating with the State of New Mexico, the University of New Mexico, and Lobo Catalyst, Inc., to build a quantum ecosystem focused on research, workforce development, and scientific discovery. Microsoft will be the initiative’s foundational software provider, anchored by it",
+      "date": "2026-12-15",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/microsoft-quantum-software-provide-mexico/",
+      "isKey": true
+    },
+    {
+      "id": "n5eada7",
+      "title": "AI-guided pruning could refine post-quantum crypto cost estimates",
+      "summary": "As the transition to post-quantum cryptography accelerates, recent advances in AI-assisted cryptanalysis have highlighted the importance of continually assessing its underlying mathematical assumptions and computational security. Researchers are using machine learning to improve established classica",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/uc-san-diego-post-quantum-crypto/",
+      "isKey": true
+    },
+    {
+      "id": "n72fdc6",
+      "title": "How many links do quantum computers need for high-fidelity entanglement?",
+      "summary": "Fault-tolerant distributed quantum computers will require high-fidelity Bell pairs between quantum processing units, but hardware constraints limit the number of parallel interconnects. Evaluating how many interconnects a given entanglement distribution protocol and hardware configuration requires t",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/toronto-high-fidelity-entanglement-many-links/",
+      "isKey": true
+    },
+    {
+      "id": "nfb67cf",
+      "title": "German Aerospace Center tests two-qubit system across full temperature range",
+      "summary": "SAXON Q’s SXQ8 CryoGen, featuring a quantum register based on two directly coupled NV centers, is now at DLR.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/dlr-two-qubit-system-german-aerospace/",
+      "isKey": true
+    },
+    {
+      "id": "nf89112",
+      "title": "Thin hexagonal boron nitride keeps quantum spins coherent for a microsecond",
+      "summary": "The spin coherence of negatively charged boron vacancies (V_B^-) embedded in few-layer hexagonal boron nitride (hBN) was investigated, revealing a promising two-dimensional (2D) platform for quantum sensing technologies. Reducing hBN thickness to the few-layer regime does not compromise spin coheren",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/charles-coulomb-hexagonal-boron-nitride-thin/",
+      "isKey": true
+    },
+    {
+      "id": "n45d8b4",
+      "title": "AI may help quantum computers learn from messy, limited data",
+      "summary": "Artificial intelligence offers promising possibilities for turning data generated by quantum experiments into knowledge, helping to build more reliable quantum technologies. Progress depends on effectively learning from scarce, noisy, and diverse experimental data, translating that learning into pra",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/help-quantum-computers-learn-messy-data/",
+      "isKey": true
+    },
+    {
+      "id": "n912699",
+      "title": "SuperQ launches ChatQLM 3.0, blending AI models with quantum computing",
+      "summary": "SuperQ Quantum Computing Inc. has announced the public release of ChatQLM 3.0, an upgraded decision-intelligence application combining multiple large language models (LLMs), mathematical optimisation and quantum computing capabilities. Available through the Apple App Store, Google Play Store and web",
+      "date": "2026-12-15",
+      "category": "industry",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/superq-chatqlm-3-0-blending-quantum-computing/",
+      "isKey": true
+    },
+    {
+      "id": "n212e31",
+      "title": "Quantum channel capacity is uncomputable, research suggests",
+      "summary": "The research proves the unassisted quantum capacity of a finite-dimensional memoryless channel is uncomputable as a function of its Choi matrix, even with an additive error of one qubit per use. The study demonstrates that even a coarse estimate of the quantum capacity would decide the halting probl",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/choi-matrix-quantum-channel-capacity-uncomputable/",
+      "isKey": true
+    },
+    {
+      "id": "n3bcfa2",
+      "title": "DWF Labs invests $2.5mn in QMS Network for post-quantum crypto",
+      "summary": "DWF Labs has committed to accelerating crypto's move into the post-quantum era, starting with a $2.5 million investment in QMS Network, an EVM-compatible Layer-1. DWF Labs led the pre-seed round in May 2026, before post-quantum security moved up the industry's agenda.",
+      "date": "2026-12-15",
+      "category": "industry",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/qms-network-dwf-labs-invests-2-5mn/",
+      "isKey": true
+    },
+    {
+      "id": "n8da64e",
+      "title": "SILEX and Silicon Quantum Computing Accelerate Quantum Silicon Production",
+      "summary": "Australia will soon produce a sovereign supply of ultra-pure silicon, accelerating Silicon Quantum Computing’s path to universal, fault-tolerant quantum computing. The world’s first laser-based silicon enrichment facility in Sydney will produce up to 20kg of quantum silicon annually, with production",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-silicon-production-silex-sqc/",
+      "isKey": true
+    },
+    {
+      "id": "ne966c9",
+      "title": "CrossBar ships Daric, a programmable post-quantum secure chip",
+      "summary": "CrossBar’s Daric now implements post-quantum verification in production, establishing a root of trust for evolving cryptographic standards.",
+      "date": "2026-12-15",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/post-quantum-chip-crossbar-ships-programmable/",
+      "isKey": true
+    },
+    {
+      "id": "n235738",
+      "title": "Harvard team finds 15.7-second Yb coherence with Rb loading",
+      "summary": "Harvard physicists achieved Yb nuclear-spin coherence of 15.7 seconds in a continuously reloaded 171Yb–87Rb atom array, preserving qubit states during Rb loading and imaging.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/15-7-second-yb-coherence-harvard-loading/",
+      "isKey": true
+    },
+    {
+      "id": "n8325f4",
+      "title": "Optimising discards and swaps boosts quantum repeater speed",
+      "summary": "Optimizing swap &#038; discard policies boosts entanglement delivery in quantum repeater chains, crucial for improving long-distance quantum communication.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/leiden-university-quantum-repeater-speed-optimising/",
+      "isKey": true
+    },
+    {
+      "id": "nebadb8",
+      "title": "A 10-qubit processor beats classical bits in a memory task",
+      "summary": "A 10-qubit processor on IBM hardware achieved quantum information advantage in a memory task, surpassing classical bits.",
+      "date": "2026-12-15",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/ibm-qubit-processor-beats-10-qubit/",
+      "isKey": true
+    },
+    {
+      "id": "n6d3e19",
+      "title": "SuperQ launches production-ready quantum cybersecurity suite",
+      "summary": "SuperQ Quantum Computing Inc. has announced that its Super PQC cybersecurity suite is now production-ready, following a directive from the US National Security Agency (NSA) to accelerate transition to post-quantum cryptography (PQC). The directive highlights concerns around “Harvest Now, Decrypt Lat",
+      "date": "2026-12-15",
+      "category": "industry",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/superq-production-ready-quantum-cybersecurity-suite/",
+      "isKey": true
+    },
+    {
+      "id": "n96ba7f",
+      "title": "IQM leads GBP 14 million quantum consortium for UK’s ProQure program",
+      "summary": "IQM selected to lead GBP 14 million quantum computing consortium as part of UK Government’s ProQure program, announcing plans to open a new R&#038;D hub in Edinburgh to support the project. The consortium will deliver an operational quantum computing testbed for independent evaluation by the Nationa",
+      "date": "2026-12-15",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/proqure-program-iqm-leads-gbp-quantum/",
+      "isKey": true
+    },
+    {
+      "id": "n569d43",
+      "title": "Pending Updates: Conferences to Remember",
+      "summary": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever. Sebastian Hassinger of The New Quantum Era podcast recorded multiple podcasts onsite, and they are pending publication over the coming weeks. We will share all of them. In the...",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Inside Quantum Technology",
+      "url": "https://www.insidequantumtechnology.com/news-archive/pending-updates-conferences-to-remember/",
+      "isKey": true
+    },
+    {
+      "id": "na4938b",
+      "title": "OSFI expects firms to advance post-quantum migration roadmaps",
+      "summary": "OSFI is now tying supervisory activities to accelerated adoption of cryptography resilient to quantum computers, expecting roadmaps aligned with 2031/2035 milestones.",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/post-quantum-migration-osfi-expects-firms/",
+      "isKey": true
+    },
+    {
+      "id": "n3a97ed",
+      "title": "Quantum computing’s early stage lets researchers build in security",
+      "summary": "Building security into quantum computing building security quantum computing By Christine Fennessy Quantum computers process information differently than conventional computers and hold the potential to solve extraordinarily complex problems across a range of scientific and engineering fields.",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/p-c-early-stage-quantum-computing/",
+      "isKey": true
+    },
+    {
+      "id": "nd8fba3",
+      "title": "Agencies struggle to fund quantum security, Government Accountability Office warns",
+      "summary": "A U.S. Government Accountability Office (GAO) report published in October 2026 highlights the work required to turn awareness of cryptographic risk into an executable transition plan, finding that across 24 major federal agencies, none fully addressed maintaining a prioritized inventory of vulnerabl",
+      "date": "2026-12-14",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/government-accountability-office-agencies-struggle-quantum/",
+      "isKey": true
+    },
+    {
+      "id": "ne2e532",
+      "title": "Quantum polynomial circuits run cleaner with Gibbs denoising",
+      "summary": "Classically trained Instantaneous Quantum Polynomial (IQP) Quantum Circuit Born Machines (QCBMs) are scalable to large qubit counts during training, but hardware noise corrupts sampled bitstrings, with standard expectation value and readout noise mitigators failing to effectively recover clean multi",
+      "date": "2026-12-14",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/arizona-state-quantum-polynomial-circuits-run/",
+      "isKey": true
+    },
+    {
+      "id": "n8c5722",
+      "title": "Dayton launches quantum center for aerospace and defense research",
+      "summary": "University of Dayton, University of Dayton Research Institute, JobsOhio and IBM announce the launch of the Quantum Innovation Center for Aerospace and Defense. The center will be the first quantum innovation center in the nation directed to research in aerospace and defense applications, bringing IB",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/udri-dayton-quantum-center-aerospace-defense/",
+      "isKey": true
+    },
+    {
+      "id": "nafa5cb",
+      "title": "Mini-Circuits details RF design for NV-center qubits",
+      "summary": "Mini-Circuits details RF engineering for controlling electron &#038; nuclear spins in diamond-based NV-center systems, starting with the 2.87 GHz zero-field splitting.",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/nv-center-qubits-mini-circuits-details/",
+      "isKey": true
+    },
+    {
+      "id": "nd13f27",
+      "title": "French firm C12’s nanotube qubits reach quantum error correction threshold",
+      "summary": "C12, a French company building spin qubit quantum processors in carbon nanotubes, is presenting results that place its technology at the quantum error correction threshold. Charge noise, the main source of error for its qubits, already sits at the level required by quantum LDPC codes, with the lowes",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/c12-quantum-error-correction-french-firm/",
+      "isKey": true
+    },
+    {
+      "id": "n208451",
+      "title": "New search method cuts gates in quantum circuit design by 94 times",
+      "summary": "Architecture-Constrained Differentiable Quantum Architecture Search (AC-DQAS) automatically designs circuits for Variational Quantum Algorithms, achieving accuracy comparable to ADAPT-QAOA with up to 94 times fewer gates.",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/southampton-quantum-circuit-design-search-method/",
+      "isKey": true
+    },
+    {
+      "id": "n0d48e3",
+      "title": "Artema Labs offers royalty-free quantum signature to Bitcoin network",
+      "summary": "Artema Labs Inc. today announced Winter Solstice, a quantum-secure digital signature scheme designed to protect Bitcoin against the emerging threat of quantum computing. Artema Labs is offering a royalty-free license to the 198-byte technology exclusively for use within the Bitcoin ecosystem.",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/artema-labs-offers-royalty-free-bitcoin/",
+      "isKey": true
+    },
+    {
+      "id": "nc2e868",
+      "title": "New method improves spin qubit control under noise",
+      "summary": "Researchers improved fidelity in manipulating qubits, specifically addressing challenges in spin qubit control, with a new deep learning method.",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/qst-spin-qubit-control-method-improves/",
+      "isKey": true
+    },
+    {
+      "id": "nc6d71d",
+      "title": "Qubit layout cuts gate count, ParityQC and Classiq show",
+      "summary": "When a circuit is designed with the qubit layout in mind from the start, the gains can be substantial, as demonstrated by Classiq and ParityQC’s EUREKA project testing of ParityQC’s quantum Fourier transform (Twine QFT). A connectivity-aware implementation of an eight-qubit QFT for a 3 × 3 grid achi",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/qubit-layout-cuts-gate-count-parityqc/",
+      "isKey": true
+    },
+    {
+      "id": "n51a424",
+      "title": "Locally mediated information limits perfect quantum teleportation",
+      "summary": "Quantum teleportation transfers an arbitrary qubit state to a distant location using shared entanglement and two classical bits, raising the question of what physically carries the continuous parameters specifying that state. The authors prove that, with the principle of locally mediated information",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/oxford-locally-mediated-teleportation-information-limits/",
+      "isKey": true
+    },
+    {
+      "id": "n0673f8",
+      "title": "Security leaders gain visibility on post-quantum exposure with Keyfactor",
+      "summary": "Keyfactor announced new capabilities in Keyfactor AgileSec, its cryptographic posture management solution, giving security leaders a view of their post-quantum cryptography (PQC) posture. The update brings together a PQC readiness dashboard and import of cryptographic bills of materials (CBOMs).",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/security-leaders-gain-visibility-post-keyfactor/",
+      "isKey": true
+    },
+    {
+      "id": "nba5370",
+      "title": "Utimaco says crypto agility and PQC migration are vital",
+      "summary": "Though not broken, Post-Quantum Cryptography requires consistent advancement, as Anthropic’s AI research accelerates cryptanalysis and highlights the need to continue the transition.",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/pqc-migration-utimaco-crypto-agility/",
+      "isKey": true
+    },
+    {
+      "id": "n082661",
+      "title": "W states unlock longer-range quantum key distribution, study shows",
+      "summary": "Makoto Ishihara, Wojciech Roga, and Masahiro Takeoka showed that multipartite device-independent quantum key distribution is possible with W states and that the protocol enables secret key distribution over longer distances than existing protocols based on GHZ states. This study provides new insight",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/keio-quantum-w-states-unlock-longer/",
+      "isKey": true
+    },
+    {
+      "id": "n23ef4a",
+      "title": "QuSoft and Eoncore launch quantum security training in Curaçao",
+      "summary": "QuSoft and Eoncore brought quantum-safe security training to Curaçao, teaching a one-and-a-half-day course at the University of Curaçao described as the first of its kind in the wider Caribbean. The training addresses the risk that a future quantum computer could break current public-key encryption,",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-security-training-qusoft-eoncore-curacao/",
+      "isKey": true
+    },
+    {
+      "id": "n3989ef",
+      "title": "Quantum firm QTREX launches Quantum Monolith Platform for active quantum devices",
+      "summary": "QTREX Quantum Ltd. (Nasdaq: QTEX) announced the commercial launch of the Quantum Monolith Platform (QMP), expanding its commercial hardware portfolio into active cryogenic quantum devices and integrated cryogenic modules. Uniting monolithic fabrication architecture, native cryogenic material systems",
+      "date": "2026-12-14",
+      "category": "industry",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/qtrex-quantum-firm-monolith-devices/",
+      "isKey": true
+    },
+    {
+      "id": "ndf636f",
+      "title": "Qedma’s codes use planar qubit connections for error correction",
+      "summary": "Qedma’s new Banana Codes advance fault-tolerant quantum computing, achieving a high logical qubit ratio with as few as four physical qubits.",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/error-correction-qedma-codes-use-qubit/",
+      "isKey": true
+    },
+    {
+      "id": "n739f7d",
+      "title": "Photons mediate energy transfer between separated quantum dot qubits",
+      "summary": "Vacuum Rabi oscillations between a single photon and a single spin demonstrate harnessing light-matter interaction at the level of a single quantum of energy. A device with two spatially separated double quantum dots and a superconducting cavity was engineered to observe these oscillations between e",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/qutech-quantum-dot-photons-mediate-energy/",
+      "isKey": true
+    },
+    {
+      "id": "nfea1da",
+      "title": "Bitget Completes Bitcoin Cold Storage Migration",
+      "summary": "Bitget is moving long-held Bitcoin in its own cold wallets to fresh addresses, expecting to complete the migration before the end of 2026, closing the most direct path a future quantum computer could use. The exchange will bring post-quantum protection to its core TLS connections by the end of Q1 20",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/bitcoin-cold-storage-bitget-completes-migration/",
+      "isKey": true
+    },
+    {
+      "id": "ndee195",
+      "title": "Qtonic Quantum launches platform for US post-quantum security rules",
+      "summary": "Qtonic Quantum Corp today launched Federal Readiness Command in QScout Pulse, the first readiness platform to cover both National Security Presidential Memorandum 19 (NSPM-19), issued December 11, and Executive Order 14412 on post-quantum cryptography. Federal civilian agencies must inventory their ",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/qtonic-quantum-platform-post-security/",
+      "isKey": true
+    },
+    {
+      "id": "n690a44",
+      "title": "Quantum X Labs publishes proofs of perfect secrecy",
+      "summary": "Quantum X Labs Inc. published mathematical proofs of perfect secrecy in quantum encryption, supported by IBM quantum computer experiments and IonQ simulations. The research, authored by Prof. Nir Sharon, Dr. Ira Wolfson, and Michael Ilan, establishes exact security thresholds and information-theoret",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-x-perfect-secrecy-labs-publishes/",
+      "isKey": true
+    },
+    {
+      "id": "n160945",
+      "title": "Making ConneQtions builds 70km quantum network across borders",
+      "summary": "Making ConneQtions, a Dutch-German Interreg project, is developing new chip-based quantum communication technology and establishing a cross-border testbed, a fibre-optic link of approximately 70 kilometres between Enschede and Münster. Ten partners from the Netherlands and Germany joined forces in J",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/conneqtions-70km-quantum-network-across/",
+      "isKey": true
+    },
+    {
+      "id": "nc8d76a",
+      "title": "XIIAI’s review shows which quantum security claims hold",
+      "summary": "XIIAI’s review assesses how well hybrid key establishment—combining traditional &#038; post-quantum methods—addresses future quantum cryptanalysis.",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-security-claims-xiiai-review/",
+      "isKey": true
+    },
+    {
+      "id": "n56a246",
+      "title": "Quantum Art’s architecture needs only four multiqubit gates",
+      "summary": "Quantum Art announced the development of an advanced compiler that compresses Clifford operations into as few as one operation, enabling deeper computation, faster execution, and efficient quantum error correction. Building on prior work demonstrating no more than four Clifford Gates are needed, the",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-art-compiler-uses-few-gate/",
+      "isKey": true
+    },
+    {
+      "id": "nff8f54",
+      "title": "FeMoco simulation needs 6,808 qubits with Alice & Bob’s cat qubits",
+      "summary": "Alice &#038; Bob’s research shows FeMoco-54, a key quantum benchmark, could run on 6,808 physical qubits using their innovative architecture.",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/alice-bob-cat-qubits-6808-qubits/",
+      "isKey": true
+    },
+    {
+      "id": "n1536d2",
+      "title": "Limited control narrows the best entanglement pumping protocols",
+      "summary": "Entanglement distillation improves fidelity, but qubit availability and register controllability limit its implementation in solid-state registers. Entanglement pumping reduces this qubit requirement by purifying a stored pair with fresh supply pairs, though its fidelity generally saturates below un",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/ulm-university-entanglement-pumping-protocols-limited/",
+      "isKey": true
+    },
+    {
+      "id": "n9f8847",
+      "title": "Unity tool tags lines with 8-byte post-quantum signatures",
+      "summary": "Yarn Spinner’s new Unity tool tags dialogue lines with 8-byte signatures using ML-DSA, a NIST standardized algorithm for protection against future quantum computing threats.",
+      "date": "2026-12-14",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/post-quantum-signatures-unity-tool-tags/",
+      "isKey": true
+    },
+    {
+      "id": "n286937",
+      "title": "Composite pulses could boost qubit stability against common control errors",
+      "summary": "Previously, controlling qubits demanded painstaking optimisation against specific hardware flaws. Now, identical π/2 pulses, varied only by phase, suppress systematic errors up to fifth order on a 20-qubit processor without bespoke calibration. This unlocks new avenues for designing universal quantu",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/composite-pulses-enhance-qubit-error-suppression/",
+      "isKey": true
+    },
+    {
+      "id": "nbc3c36",
+      "title": "ERC-4337 BNB Chain demo shows quantum-safe wallet transfer on BSC",
+      "summary": "A new BNB Chain demo showcases a smart-contract wallet using ERC-4337 and post-quantum signatures like ML-DSA-44, securing funds against future quantum computing threats.",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/bnb-chain-quantum-safe-wallet-transfer/",
+      "isKey": true
+    },
+    {
+      "id": "n70172e",
+      "title": "UNESCO and Groningen University offer free quantum sensing workshop",
+      "summary": "UNESCO-University of Groningen is offering a remote training workshop on quantum sensing, with special emphasis on diamond-based methods and applications. The deadline to apply for this free workshop is 31 January 2027.",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantum-sensing-workshop-unesco-groningen-university/",
+      "isKey": true
+    },
+    {
+      "id": "n1406e8",
+      "title": "UAE Cyber Security Council, QuantumGate and CPX speed post-quantum migration",
+      "summary": "The UAE Cyber Security Council, QuantumGate &#038; CPX are collaborating to accelerate the nation’s transition to post-quantum cryptography, bolstering defenses against threats from quantum computing and AI.",
+      "date": "2026-12-14",
+      "category": "breakthrough",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/quantumgate-post-quantum-migration-uae-cyber/",
+      "isKey": true
+    },
+    {
+      "id": "n9a1aa9",
+      "title": "Granular aluminum shows a tenfold deviation from standard superconductivity",
+      "summary": "Granular aluminum provides sheet kinetic inductances in the range and is used in superinductors, fluxonium qubits, parametric amplifiers, and kinetic-inductance detectors, requiring circuit design at microwave frequencies. Accurate kinetic-inductance estimates are essential for granular-aluminum mic",
+      "date": "2026-12-14",
+      "category": "policy",
+      "source": "Quantum Zeitgeist",
+      "url": "https://quantumzeitgeist.com/israel-technology-granular-aluminum-tenfold-deviation/",
+      "isKey": true
+    },
     {
       "id": "nfe095a",
       "title": "Maybell Quantum and SDT Sign Distribution and System Integration Agreement for Korea, Japan, Malaysia, and Taiwan",
